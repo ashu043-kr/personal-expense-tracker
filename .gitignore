@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Data files (user-specific, generated at runtime)
+data/
+
+# PDF exports
+*.pdf
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.swp
